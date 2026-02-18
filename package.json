@@ -1,0 +1,10 @@
+{
+  "name": "itechnology-website",
+  "version": "1.0.0",
+  "description": "iTechnology Graphics Design Company Website",
+  "scripts": {
+    "dev": "python app.py",
+    "start": "python app.py"
+  },
+  "dependencies": {}
+}
